@@ -2,7 +2,7 @@ replicaCount: 1
 fullnameOverride: auth-service
 image:
   repository: 737206604230.dkr.ecr.us-east-1.amazonaws.com/auth-service
-  tag: sha-31d3136
+  tag: sha-a077f5a
   pullPolicy: Always
 service:
   type: ClusterIP
