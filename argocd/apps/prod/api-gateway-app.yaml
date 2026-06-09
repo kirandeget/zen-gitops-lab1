@@ -13,7 +13,7 @@ spec:
   project: pharma
 
   source:
-    repoURL: https://github.com/DPP-2026/zen-gitops.git
+    repoURL: https://github.com/kirandeget/zen-gitops-lab1.git
     targetRevision: HEAD
     path: helm-charts
     helm:
